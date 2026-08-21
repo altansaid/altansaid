@@ -13,7 +13,7 @@
 </a>
 &nbsp;
 <a href="mailto:altansaid13@outlook.com">
-  <img src="https://img.shields.io/badge/Email-altansaid13@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-altansaid13@outlook.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -30,11 +30,15 @@ I actively explore AI-driven development, building workflows and automation syst
 
 ## Projects
 
+**[Crew Tower](https://crewtower.app)** — Native macOS app that turns the MacBook notch into a control tower for AI coding agents. It watches every Claude Code, Codex, Cursor and Gemini session you have running, shows which one is waiting on you, and lets you approve, deny, answer or jump straight to the exact terminal tab — without leaving what you are doing. Written in Swift, licensed and updated through a Cloudflare Worker.
+
 **[Rolevanta](https://www.rolevanta.com/coming-soon)** - AI-orchestrated workflow that analyzes job descriptions, generates tailored resumes and cover letters, creates interview question sets, and tracks applications through a modular, stateful pipeline with scoring and version control.
 
 **[QDock](https://qdock.saidaltan.com)** — macOS menu bar app that tracks AI coding usage in real time across Claude Code and Codex, built to eliminate workflow friction and give instant visibility into token consumption during active development.
 
 **[PLAB2 Practice Platform](https://plab2practice.com)** — Real-time mock exam platform serving more than 200 users across the world, featuring synchronized sessions, role-based participation, and live voice/video interaction.
+
+A full index of everything I have shipped, with links: **[altansaid.github.io](https://altansaid.github.io)**
 
 ---
 
