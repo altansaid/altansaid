@@ -47,7 +47,6 @@ Also: [PLAB 2 Practice](https://plab2practice.com), a real-time platform where d
 - **[QDock](https://github.com/altansaid/QDock)** (Swift): a native Mac menu bar app that shows your Claude Code and Codex usage limits in real time.
 - **[AI Social Engagement Engine](https://github.com/altansaid/ai-social-engagement-engine)** (n8n): finds relevant X conversations, drafts on-brand replies with an LLM, and posts them after a one-tap Slack approval.
 - **[Resume Pipeline](https://github.com/altansaid/resume-pipeline)** (n8n): tailors a resume to a job description with OpenAI and sends it for review in Slack.
-- **[InterviewCoach AI](https://github.com/altansaid/interviewcoach-ai)** (JavaScript): an AI-powered interview practice app.
 
 ### Talks
 
