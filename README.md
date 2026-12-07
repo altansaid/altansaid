@@ -2,7 +2,7 @@
 
 I'm a software developer in Ottawa.
 I take the time to understand the product, the people who use it, and where it needs to go, and that understanding shapes what I build, how I build it, and which trade-offs I make along the way.
-I work with Claude Code, Codex and a handful of agents every day, which lets me take a product from idea to real users on my own.
+I work with Claude Code, Firstmate and a handful of agents every day, which lets me take a product from idea to real users on my own.
 Most of my work is in TypeScript, React and Python, and lately a fair bit of Swift.
 
 [saidaltan.com](https://saidaltan.com) · [LinkedIn](https://www.linkedin.com/in/altansaid) · [X](https://x.com/Saltan_PK) · [altansaid13@outlook.com](mailto:altansaid13@outlook.com)
